@@ -1,0 +1,11 @@
+{
+  "version": "1.11",
+  "release_date": "2026-12-03",
+  "download_url": "https://github.com/YOUR_USERNAME/dubber_capcut_craft_pro/releases/download/v1.11/Steav_Dubbing_Pro.exe",
+  "changelog": [
+    "In-app GitHub auto-updater (Releases, version.json & Branch support)",
+    "Header Style background color/gradient & Angkor banner customization",
+    "Batch Media & Audio Converter Studio (FFmpeg + Demucs AI)",
+    "12 Animated Chibi mascots & Win32 taskbar app icon support"
+  ]
+}
