@@ -1,11 +1,12 @@
 {
-  "version": "v1.13",
-  "release_date": "2026-12-03",
+  "version": "1.13",
+  "release_date": "2026-12-16",
   "download_url": "https://github.com/chanvanna3/SteavDubbing/releases/download/v1.13/Steav_Dubbing_Pro_Setup.v1.13.exe",
   "changelog": [
-    "In-app GitHub auto-updater (Releases, version.json & Branch support)",
-    "Header Style background color/gradient & Angkor banner customization",
-    "Batch Media & Audio Converter Studio (FFmpeg + Demucs AI)",
-    "12 Animated Chibi mascots & Win32 taskbar app icon support"
+    "Multi-Language UI Switcher in Settings: Cambodia (Khmer), Indonesia & English",
+    "$teav $tudio Workspace & unified Dark Glass UI across Anti-Copyright, Compressor, Merger & Splitter tabs",
+    "Crisp 3D/Animated UI icons, SpinBox arrows, Radio/Checkbox indicators & waving Cambodia/Indonesia Flag mascots",
+    "Khmer & Indonesia Header Stickers plus 3D Cultural & Silk Flag Header Wallpapers",
+    "Improved New Project reset, Target Language script accuracy & Audio Dub / Subtitle Translate tracks"
   ]
 }
