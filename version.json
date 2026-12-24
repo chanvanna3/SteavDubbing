@@ -1,15 +1,16 @@
 {
-  "version": "1.13",
-  "release_date": "2026-12-23",
-  "download_url": "https://github.com/chanvanna3/SteavDubbing/releases/download/v1.13/Steav_Dubbing_Pro_WebSetup.exe",
+  "version": "1.14",
+  "release_date": "2026-12-24",
+  "download_url": "https://github.com/chanvanna3/SteavDubbing/releases/download/v1.14/Steav_Dubbing_Pro_WebSetup.exe",
   "changelog": [
-    "Multi-Language UI Switcher in Settings: Cambodia (Khmer), Indonesia & English",
-    "$teav $tudio Workspace & unified Dark Glass UI across Anti-Copyright, Compressor, Merger & Splitter tabs",
-    "Crisp 3D/Animated UI icons, SpinBox arrows, Radio/Checkbox indicators & waving Cambodia/Indonesia Flag mascots",
-    "Khmer & Indonesia Header Stickers plus 3D Cultural & Silk Flag Header Wallpapers",
-    "Improved New Project reset, Target Language script accuracy & Audio Dub / Subtitle Translate tracks"
+    "Turbo Stream-Copy (-c:v copy) & NVIDIA NVENC HQ GPU Export across $teav Dub, $teav Dub+, $teav Studio & $teav Recap — up to 50x faster with 100% original sharpness",
+    "Gen-Z Neon & Digital 2027 Animated UI for $teav Dub+ plus Floating Glassmorphic Action Toasts across all workspaces",
+    "Upgraded Google Gemini AI Engine (gemini-3.5-flash-lite / gemini-3.8-flash) with Auto-Fallback & Live Model Discovery",
+    "$teav Recap Strict Khmer Script Guard, Edge-TTS 1006 Anti-Throttling Fix & Smart Chunk Resume Cache",
+    "SRT xEdit VIP Pro Overhaul (UTF-8 Khmer safe, live API Key tester, editable timecodes) & $teav Studio full FFmpeg 9.1 GPU pipeline",
+    "Auto-Detect Speaker Gender for Edge-TTS & Emotional Khmer Script Presets"
   ],
-  "installer_zip_url": "https://github.com/chanvanna3/SteavDubbing/releases/download/v1.13/Steav_Dubbing_Pro_v1.13_win64.zip",
-  "installer_sha256": "83e0252c2e879a92075844a03e273a1a2a9da354f1f54d869ce7cf46729cc716",
-  "installer_zip_size_mb": 731.6
+  "installer_zip_url": "https://github.com/chanvanna3/SteavDubbing/releases/download/v1.14/Steav_Dubbing_Pro_v1.14_win64.zip",
+  "installer_sha256": "b62bfcbe9b993a32e7c9b814281e134ae4500df0f1d007f61e229354581f78bb",
+  "installer_zip_size_mb": 768.5
 }
