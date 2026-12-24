@@ -1,16 +1,16 @@
 {
-  "version": "1.14",
+  "version": "1.15",
   "release_date": "2026-12-24",
-  "download_url": "https://github.com/chanvanna3/SteavDubbing/releases/download/v1.14/Steav_Dubbing_Pro_WebSetup.exe",
+  "download_url": "https://github.com/chanvanna3/SteavDubbing/releases/download/v1.15/Steav_Dubbing_Pro_WebSetup.exe",
   "changelog": [
-    "Turbo Stream-Copy (-c:v copy) & NVIDIA NVENC HQ GPU Export across $teav Dub, $teav Dub+, $teav Studio & $teav Recap — up to 50x faster with 100% original sharpness",
-    "Gen-Z Neon & Digital 2027 Animated UI for $teav Dub+ plus Floating Glassmorphic Action Toasts across all workspaces",
-    "Upgraded Google Gemini AI Engine (gemini-3.5-flash-lite / gemini-3.8-flash) with Auto-Fallback & Live Model Discovery",
-    "$teav Recap Strict Khmer Script Guard, Edge-TTS 1006 Anti-Throttling Fix & Smart Chunk Resume Cache",
-    "SRT xEdit VIP Pro Overhaul (UTF-8 Khmer safe, live API Key tester, editable timecodes) & $teav Studio full FFmpeg 9.1 GPU pipeline",
-    "Auto-Detect Speaker Gender for Edge-TTS & Emotional Khmer Script Presets"
+    "New Interactive 'How To Use' Academy Tab (Khmer, English & Indonesian) with 10 Step-by-Step Lessons & Zoomable Real App Screenshots",
+    "Animated Holographic Wave-Jump Version Pill Badge & '$teav Dubbing Pro' Studio Header Branding",
+    "Bundled FFmpeg 9.1 GPU Priority Fix, Strict 'Sub: OFF' Protection & Native Khmer Fonts in PyAV Fallback (zero square tofu boxes)",
+    "Bulletproof GitHub Self-Updater (%TEMP% download, Auto-Retry 3x, CDN Cache-Busting & Antivirus Browser Fallback)",
+    "CapCut-Style Online Web Installer with Live 4-Slide App Feature Showcase & Full User Config Preservation",
+    "Turbo Stream-Copy (-c:v copy) & NVIDIA NVENC HQ GPU Export across $teav Dub, $teav Dub+, $teav Studio & $teav Recap"
   ],
-  "installer_zip_url": "https://github.com/chanvanna3/SteavDubbing/releases/download/v1.14/Steav_Dubbing_Pro_v1.14_win64.zip",
-  "installer_sha256": "c7ca009e0cef1a448eae27b96179bd4d41206bd399e2cada930e97e5e9239411",
-  "installer_zip_size_mb": 768.5
+  "installer_zip_url": "https://github.com/chanvanna3/SteavDubbing/releases/download/v1.15/Steav_Dubbing_Pro_v1.15_win64.zip",
+  "installer_sha256": "d83d6eac236bba23eb002d3ccf53e2ad4030101179c3ba98fcb211a9d512c637",
+  "installer_zip_size_mb": 770.1
 }
