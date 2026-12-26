@@ -1,16 +1,16 @@
 {
-  "version": "1.15",
-  "release_date": "2026-12-24",
-  "download_url": "https://github.com/chanvanna3/SteavDubbing/releases/download/v1.15/Steav_Dubbing_Pro_WebSetup.exe",
+  "version": "1.16",
+  "release_date": "2026-12-25",
+  "download_url": "https://github.com/chanvanna3/SteavDubbing/releases/download/v1.16/Steav_Dubbing_Pro_WebSetup.exe",
   "changelog": [
-    "New Interactive 'How To Use' Academy Tab (Khmer, English & Indonesian) with 10 Step-by-Step Lessons & Zoomable Real App Screenshots",
-    "Animated Holographic Wave-Jump Version Pill Badge & '$teav Dubbing Pro' Studio Header Branding",
-    "Bundled FFmpeg 9.1 GPU Priority Fix, Strict 'Sub: OFF' Protection & Native Khmer Fonts in PyAV Fallback (zero square tofu boxes)",
-    "Bulletproof GitHub Self-Updater (%TEMP% download, Auto-Retry 3x, CDN Cache-Busting & Antivirus Browser Fallback)",
-    "CapCut-Style Online Web Installer with Live 4-Slide App Feature Showcase & Full User Config Preservation",
-    "Turbo Stream-Copy (-c:v copy) & NVIDIA NVENC HQ GPU Export across $teav Dub, $teav Dub+, $teav Studio & $teav Recap"
+    "Gemini Router Cyber AI Hub (8 Keys): Pool up to 8 Gemini API keys with live 60 FPS energy telemetry & instant HTTP 429 auto-failover across $teav Dub, $teav Dub+, $teav Recap, Visual AI & SRT xEdit",
+    "VoxCPM 2 Voice Clone Studio: Curated Voice Ai Real (13) & Voice Animation Mov (12) voice packs with Pre-Transcribe Popup & Automatic Male/Female Character Casting",
+    "$teav Recap Dual-Folder Parallel Batch & Batch Setup: Run 2 Folders simultaneously with Visual Keyframes AI (silent videos), Timed Story-Sync or Full-Duration Recap, and Per-Lane Edge-TTS / VoxCPM 2 Voice Picker",
+    "AI Viral Thumbnail Studio Pro (16 Styles): 3 Tabbed Style Packs (Viral / Anime / Pop) for 16:9 YouTube/FB & 9:16 TikTok/Reels, Custom Channel Logo & Intro Thumbnail in $teav Dub+",
+    "Post-TTS Voice FX Tweaker + WYSIWYG Live Crop & Aspect Ratio (16:9 / 9:16 / 1:1): 48kHz Anti-Clipping Audio Engine, Raw A/B Audition, Live Applied Crop & Script Studio Add/Clear/Re-Translate Fixes",
+    "Universal Multi-Screen Responsive Layout (14\"–27\"+ Full-Screen), Live Online/Render Bounce Telemetry & Upgraded 15-Lesson Interactive 'How To Use' Guide (Khmer / English / Indonesian) with Real HD Screenshots"
   ],
-  "installer_zip_url": "https://github.com/chanvanna3/SteavDubbing/releases/download/v1.15/Steav_Dubbing_Pro_v1.15_win64.zip",
-  "installer_sha256": "d83d6eac236bba23eb002d3ccf53e2ad4030101179c3ba98fcb211a9d512c637",
-  "installer_zip_size_mb": 770.1
+  "installer_zip_url": "https://github.com/chanvanna3/SteavDubbing/releases/download/v1.16/Steav_Dubbing_Pro_v1.16_win64.zip",
+  "installer_sha256": "29d582a2e4b5a0ddcae9b6abf7ed8f6222c66b47e6164b258ae75b4b27bcf647",
+  "installer_zip_size_mb": 787.5
 }
